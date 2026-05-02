@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulariocandidaturadocente</title>
+</head>
+
+<body>
+    <header> 
+        <h1> Formulário de Candidatura Docente</h1>
+
+        <nav>
+<ul>
+    <li><a href="#identificacao">Identificação</a></li>
+    <li><a href="#candidatura">Candidatura</a></li>
+    <li><a href="#escolaridade">Escolaridade</a></li>
+    <li>Descrição</li>
+
+</ul>
+        </nav>
+    </header>
+
+    <section id="identificacao">
+
+        <h2> Identificação</h2>
+        <form action="">
+             <label for="fname">First name:</label><br>
+             <input type="text" id="fname" name="fname" value="" required><br>
+             <label for="lname">Last name:</label><br>
+             <input type="text" id="lname" name="lname" value="" required><br><br>
+            
+            
+            <label for="E-mail">E-mail: </label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="datemin">Data de Nascimento: </label><br>
+            <input type="date" id="datemin" name="datemin" min="1950-01-01" required><br><br>
+
+            
+      
+      
+       
+
+    </section>
+
+    <section id="candidatura">
+
+        <h2>Candidatura</h2>
+
+        <label for="disciplina">Para qual disciplina está se candidatando? </label><br>
+        <select name="disciplina" id="disciplina" required>
+            <option value="arte">Arte</option>
+            <option value="biologia">Biologia</option>
+            <option value="ciencias">Ciências</option>
+            <option value="geografia">Geografia</option>
+            <option value="historia">História</option>
+            <option value="matematica">Matemática</option>
+            <option value="portugues">Português</option>            
+            <option value="quimica">Química</option>         
+            <option value="pedagogiaAlfabetizacao">Pedagogia - Alfabetização</option>
+             <option value="pedagogiaEja">Pedagogia - EJA</option>
+        </select> <br><br>
+            
+        <label for="turno">Turnos disponiveis </label><br>
+        <select name="turno" id="turno" required>
+            <option value="matutino">Matutino</option>
+            <option value="vespertino">Vespertino</option>
+            <option value="matutinoVespertino">Matutino - Vespertino</option>
+            <option value="noturno">Noturno</option>
+            <option value="vespertinoNoturno">Vespertino - Noturno</option>
+            <option value="matutinoNoturno">Matutino - Noturno</option>
+            <option value="matutinoVespertinoNoturno">Matutino - Vespertino - Noturno</option>
+        </select>
+
+
+    </section><br><br>
+
+    <section id="escolaridade">
+
+        <h2> Escolaridade </h2>
+
+        <label for="escolaridade">Nível de Escolaridade</label><br>
+        <select name="escolaridade" id="escolaridade" required>
+            <option value="superiorCompleto"> Ensino Supeerior Completo</option>
+            <option value="cursandoMestradro"> Cursando Mestrado</option>
+            <option value="mestrado">Mestrado Completo</option>
+            <option value="curdandoDotorado">Cursando Doutorado</option>
+            <option value="doutorado">Doutorado Completo</option>
+            
+
+        </select><br><br>
+
+    </section>
+
+    <section id="descricao">
+
+        <h2>Descrição</h2>
+        
+        <label for="descricao"> Descreva sobre suas habilidades e perfil profissional: </label><br>
+        <textarea name="descricao" id="descricao" cols="30" rows="15">
+            
+        </textarea> <br><br>
+
+        </label>
+
+    </section>
+
+ <input type="submit" value="Enviar Candidatura"> 
+
+
+</form>
+
+
+    
+</body>
+</html>
